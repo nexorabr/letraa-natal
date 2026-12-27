@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Letra A Cafeteria | Petrópolis, Natal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Figtree:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--esp:#1b120d;--red:#ff5a4d;--redd:#b3261e;--wood:#c98a4b;--cr:#f5ebd9;--blue:#27457a}
+*{box-sizing:border-box;margin:0}img{display:block;max-width:100%;height:auto}html,body{overflow-x:clip}
+body{font:400 17px/1.55 Figtree,sans-serif;background:var(--cr);color:var(--esp)}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.02}
+.w{padding:72px 22px;max-width:1180px;margin:0 auto}
+.dk{background:var(--esp);color:var(--cr)}
+.hero{background:var(--esp);color:var(--cr);display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden}
+.hero .pic{aspect-ratio:4/5;max-height:640px}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:34px 22px 56px}
+.hero .hand{font:600 28px Caveat,cursive;color:var(--red);margin-bottom:10px}
+h1{font-size:clamp(46px,13vw,104px);margin-bottom:18px}h1 em{font-style:normal;color:var(--red)}
+.hero p{max-width:30em;color:#e9dcc6;margin-bottom:26px}
+.bt{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.btn{display:inline-block;padding:16px 26px;border-radius:4px;font-weight:800;text-decoration:none;background:var(--red);color:#1b120d;border:2px solid var(--red)}
+.btn.l{background:transparent;color:var(--cr);border-color:var(--cr)}
+.strip{background:var(--red);color:#1b120d;padding:22px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;font-weight:800;text-align:center}
+.strip b{font-family:'Rozha One';font-size:30px;font-weight:400}
+.lab{font:600 26px Caveat,cursive;color:var(--redd);margin-bottom:6px}.dk .lab{color:var(--red)}
+h2{font-size:clamp(34px,9vw,64px);margin-bottom:34px}
+.item{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:40px;background:#fff8ea;border:2px solid var(--esp)}
+.item .pic{aspect-ratio:1/1;overflow:hidden}.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .tx{padding:24px 22px 28px}.item .n{font:600 30px Caveat;color:var(--redd)}
+.item h3{font-size:32px;margin:2px 0 10px}.item p{margin-bottom:20px}
+.ped{display:inline-block;padding:13px 22px;background:var(--esp);color:var(--cr);text-decoration:none;font-weight:800;border-radius:4px}
+.frase{text-align:center;font-family:'Rozha One';font-size:clamp(30px,8vw,64px);line-height:1.1;padding:90px 22px}
+.casa{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}.casa img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--cr)}
+.casa p{color:#e9dcc6;margin-bottom:14px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g{position:relative;aspect-ratio:3/4;overflow:hidden;border:2px solid var(--esp)}.g:nth-child(3n+1){grid-column:span 2;aspect-ratio:4/3}
+.g img{width:100%;height:100%;object-fit:cover}.g figcaption{position:absolute;left:0;bottom:0;background:var(--esp);color:var(--cr);padding:6px 12px;font:600 20px Caveat}
+.rev{background:var(--blue);color:#fff;text-align:center}.rev blockquote{font-family:'Rozha One';font-size:clamp(28px,7vw,52px);line-height:1.15;margin:20px auto;max-width:18em}
+.rev .st{color:#ffd166;letter-spacing:6px;font-size:26px}.rev cite{font-style:normal;font-weight:600}
+form{background:#fff8ea;border:2px solid var(--esp);padding:26px 22px;max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font:600 26px Caveat;margin-bottom:10px;color:var(--redd)}
+form label{display:block;padding:13px 14px;border:2px solid #d9c9aa;margin-bottom:8px;cursor:pointer;border-radius:4px}
+form label:has(input[type=checkbox]:checked){background:var(--esp);border-color:var(--esp);color:var(--cr)}
+form label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+form input[type=checkbox]{margin-right:10px;accent-color:var(--red)}
+form input[type=text]{width:100%;padding:13px;border:2px solid #d9c9aa;font:inherit;margin:6px 0 16px;background:#fff}
+form [data-msg]{font-size:15px;background:#efe2c8;padding:12px;margin-bottom:16px}
+form .go{display:inline-block;background:var(--red);color:#1b120d;padding:16px 24px;font-weight:800;text-decoration:none;border-radius:4px}
+details{border-top:2px solid var(--cr);padding:20px 0}details:last-child{border-bottom:2px solid var(--cr)}summary{font:400 24px 'Rozha One';cursor:pointer}details p{margin-top:12px;color:#e9dcc6}
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px dotted #b99d72}
+.hor .addr{font:400 28px/1.2 'Rozha One'}
+footer{background:var(--esp);color:#bba98c;padding:40px 22px 120px;text-align:center;font-size:14px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .35s}.fix.on{transform:none}
+.fix a{display:block;padding:16px;background:var(--red);color:#1b120d;font-weight:800;text-decoration:none;border-radius:4px;box-shadow:0 6px 20px #0006}
+@media(min-width:860px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(900px,100vh)}.hero .pic{order:2;aspect-ratio:auto;max-height:none}.hero .tx{align-self:center;padding:60px 56px}
+.item{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}.item.i1 .pic{order:2}.item .tx{align-self:center;padding:40px}.casa,.hor{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.g,.g:nth-child(3n+1){grid-column:auto;aspect-ratio:3/4}.fix{display:none}}
+</style></head><body>
+<header class="hero"><div class="pic" data-entra="foto"><img src="img/e-full.jpg" alt="Bebida com bolinhas, Letra A Cafeteria" fetchpriority="high"></div>
+<div class="tx"><p class="hand" data-abre="0">Cafeteria em Petrópolis, Natal</p><h1 data-abre="1">Letra A<br><em>Cafeteria</em></h1><p data-abre="2">Café, chocolate na taça e bolo para dividir a mesa. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn l" href="#vitrine">Ver o que tem</a></div></div></header>
+<div class="strip"><span><b>4,7</b> nota no Google</span><span><b>161</b> avaliações</span><span>R. Potengi, 521</span></div>
+<section class="w" id="vitrine"><p class="lab">Para pedir hoje</p><h2>Cinco para começar</h2>
+<article class="item i0" data-entra="sobe"><div class="pic"><img src="img/a-full.jpg" alt="Café na taça com doce" loading="lazy" width="900" height="900"></div><div class="tx"><span class="n">01</span><h3>Café na taça com doce</h3><p>Café cremoso na taça de vidro, com cobertura crocante e um docinho no pires.</p><a data-btn class="ped" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20o%20caf%C3%A9%20na%20ta%C3%A7a%20com%20doce.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item i1" data-entra="sobe"><div class="pic"><img src="img/b-full.jpg" alt="Café gelado e bolinho" loading="lazy" width="900" height="900"></div><div class="tx"><span class="n">02</span><h3>Café gelado e bolinho</h3><p>Café gelado com canudo para acompanhar um bolinho do dia no prato.</p><a data-btn class="ped" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20o%20caf%C3%A9%20gelado%20com%20bolinho.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item i0" data-entra="sobe"><div class="pic"><img src="img/c-full.jpg" alt="Chocolate na taça" loading="lazy" width="900" height="900"></div><div class="tx"><span class="n">03</span><h3>Chocolate na taça</h3><p>Chocolate na taça com cacau por cima, para quem quer fechar a tarde com sobremesa.</p><a data-btn class="ped" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20o%20chocolate%20na%20ta%C3%A7a.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item i1" data-entra="sobe"><div class="pic"><img src="img/d-full.jpg" alt="Café com fatia de bolo" loading="lazy" width="900" height="900"></div><div class="tx"><span class="n">04</span><h3>Café com fatia de bolo</h3><p>Café com espuma e uma fatia de bolo para dividir a mesa.</p><a data-btn class="ped" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20caf%C3%A9%20com%20fatia%20de%20bolo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item i0" data-entra="sobe"><div class="pic"><img src="img/e-full.jpg" alt="Bebida com bolinhas" loading="lazy" width="900" height="900"></div><div class="tx"><span class="n">05</span><h3>Bebida com bolinhas</h3><p>Café gelado em camadas com bolinhas no fundo, a mais diferente da casa.</p><a data-btn class="ped" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20a%20bebida%20com%20bolinhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</section>
+<section class="dk"><p class="frase" data-palavras>Dia leve, café forte. Passa aqui, senta e pede o que combina com a tarde.</p></section>
+<section class="dk" style="border-top:1px solid #3a2a20"><div class="w casa"><div data-entra="foto"><div class="pic"><img src="img/m-full.jpg" alt="Balcão e máquina de café da Letra A" loading="lazy"></div></div><div><p class="lab">A casa</p><h2>Balcão, máquina e letreiro aceso</h2><p>Na Rua Potengi, 521, em Petrópolis, a Letra A abre de segunda a sexta. Chegue, escolha a mesa e peça no balcão.</p><p>Quem vai conta que o ambiente é simples e dá vontade de ficar. Se vem em grupo ou sozinho, a mesa é sua.</p><a data-btn class="btn" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site.%20Posso%20reservar%20uma%20mesa%3F" target="_blank" rel="noopener">Perguntar sobre mesa</a></div></div></section>
+<section class="w"><p class="lab">Da mesa deles</p><h2>Detalhes da casa</h2><div class="gal"><figure class="g g0"><img src="img/a-copo.jpg" alt="Café na taça" loading="lazy"><figcaption>Café na taça</figcaption></figure><figure class="g g1"><img src="img/e-bol.jpg" alt="Bolinhas no fundo" loading="lazy"><figcaption>Bolinhas no fundo</figcaption></figure><figure class="g g2"><img src="img/d-letra.jpg" alt="Dia leve, café forte" loading="lazy"><figcaption>Dia leve, café forte</figcaption></figure><figure class="g g3"><img src="img/c-topo.jpg" alt="Pó de cacau" loading="lazy"><figcaption>Pó de cacau</figcaption></figure><figure class="g g4"><img src="img/b-prato.jpg" alt="Prato de azulejo" loading="lazy"><figcaption>Prato de azulejo</figcaption></figure><figure class="g g5"><img src="img/m-maq.jpg" alt="A máquina de café" loading="lazy"><figcaption>A máquina de café</figcaption></figure><figure class="g g6"><img src="img/d-bolo.jpg" alt="Fatia de bolo" loading="lazy"><figcaption>Fatia de bolo</figcaption></figure><figure class="g g7"><img src="img/e-taca.jpg" alt="Em camadas" loading="lazy"><figcaption>Em camadas</figcaption></figure></div></section>
+<section class="rev"><div class="w"><p class="lab" style="color:#ffd166">Quem deu 5 estrelas</p><p class="st" aria-hidden="true">★★★★★</p><blockquote>“o melhor rolê Gen Z da cidade. ótima comida, cafés e dj sera muitooo bons!”</blockquote><cite>Pedro H., no Google</cite></div></section>
+<section class="w"><p class="lab">Monte o seu</p><h2>Marque e envie</h2>
+<form data-pedido="5584994216814" data-oi="Oi, Letra A! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Café na taça com doce" checked>Café na taça com doce</label><label><input type="checkbox" value="Café gelado e bolinho">Café gelado e bolinho</label><label><input type="checkbox" value="Chocolate na taça">Chocolate na taça</label><label><input type="checkbox" value="Café com fatia de bolo">Café com fatia de bolo</label><label><input type="checkbox" value="Bebida com bolinhas">Bebida com bolinhas</label></fieldset><label for="det" style="border:0;padding:0;cursor:default">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quantas pessoas, que horas passa aí"><p data-msg aria-live="polite">Oi, Letra A! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="go" href="https://wa.me/5584994216814" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="dk"><div class="w"><p class="lab">Dúvidas</p><h2>Antes de ir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima e envie. A conversa abre no WhatsApp com tudo escrito.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são passados na conversa do WhatsApp.</p></details>
+<details><summary>Que horas abrem?</summary><p>De segunda a quinta, das 13h30 às 20h. Na sexta, das 14h à meia-noite. Sábado e domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Rua Potengi, 521, Petrópolis, Natal.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="w hor"><div><p class="lab">Horário</p><h2>Quando abrimos</h2><ul><li><span>Segunda a quinta</span><b>13:30 – 20:00</b></li><li><span>Sexta</span><b>14:00 – 00:00</b></li><li><span>Sábado e domingo</span><b>Fechado</b></li></ul></div>
+<div><p class="lab">Endereço</p><p class="addr">R. Potengi, 521<br>Petrópolis, Natal – RN<br>59020-030</p><p style="margin:16px 0">WhatsApp (84) 99421-6814</p><a data-btn class="btn" style="color:#1b120d" href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Letra A Cafeteria · R. Potengi, 521 · Petrópolis, Natal</footer>
+<div class="fix" id="fix"><a data-btn href="https://wa.me/5584994216814?text=Oi%2C%20Letra%20A%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
